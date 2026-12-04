@@ -1,0 +1,7 @@
+{
+  "anthropics/claude-code": 158106,
+  "anthropics/anthropic-sdk-python": 4146,
+  "openai/openai-python": 32318,
+  "langchain-ai/langchain": 150389,
+  "ollama/ollama": 189130
+}
